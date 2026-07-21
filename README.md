@@ -77,23 +77,9 @@ Run the project using the **Live Server** extension in Visual Studio Code.
 
 ## 🌐 Live Demo
 
-Add your GitHub Pages link after deployment.
-
-Example:
 
 https://supraja-1401.github.io/Weather_report/
 
----
-
-## 📸 Screenshot
-
-Add a screenshot of your project here.
-
-Example:
-
-```
-images/weather-report.png
-```
 
 ---
 
