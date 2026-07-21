@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+}
+
+.bg-container {
+    background-image: linear-gradient(to bottom, #b96fa1, #5a3f8c);
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.Top-container {
+    display: flex;
+    flex-direction: row;
+}
+
+h1 {
+    color: #ffffff;
+    font-family: "Roboto";
+}
+
+h4 {
+    color: #ffffff;
+    font-family: "Roboto";
+}
+
+p {
+    color: #ffffff;
+    font-family: "Roboto";
+}
+
+.card {
+    background-color: #ffffff20;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.card1 {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+@media (min-width:900px) {
+    .bg-container {
+        height: 50vh;
+    }
+
+    .cards-container {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .card {
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: space-around;
+        padding: 10px;
+    }
+}
